@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Town of Del Norte, Colorado, Municipal Website Mockup by Lexis Sapphire Studio</title>
+<meta name="description" content="Mockup concept for the Town of Del Norte municipal website: meetings, notices, utilities, permits, forms, calendar, and Town Hall contact in one accessible, mobile-first site.">
+<style>
+  :root{
+    --navy:#16324f; --navy2:#1f4a6b; --sky:#2f7fb8; --gold:#c9a227; --gold2:#e8c85a;
+    --paper:#f7f5ef; --card:#ffffff; --ink:#1c2b3a; --muted:#5a6b7d; --line:#d9e2ec;
+    --green:#2e7d4f; --red:#b42318; --blue-cta:#2563eb; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+  a{color:var(--blue-cta)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+  .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .skip:focus{left:12px;top:12px;width:auto;height:auto;background:#fff;color:var(--navy);padding:10px 14px;border-radius:10px;z-index:10000}
+  .demo-strip{background:#111827;color:#fff;text-align:center;padding:9px 14px;font-size:13px;letter-spacing:.02em}
+  .demo-strip strong{color:var(--gold2)}
+  .alert{background:var(--red);color:#fff;padding:10px 16px;text-align:center;font-size:14px}
+  .alert a{color:#fff;text-decoration:underline}
+  header.site{background:var(--navy);color:#fff}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+  .topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 0;font-size:13px;color:#dbe7f3}
+  .topbar a{color:#fff}
+  .brand{display:flex;gap:14px;align-items:center;padding:10px 0 16px}
+  .seal{width:58px;height:58px;border-radius:50%;background:linear-gradient(145deg,var(--gold2),var(--gold));color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;border:3px solid #fff;flex:0 0 auto}
+  .brand h1{font-family:Georgia,serif;font-size:clamp(24px,4vw,38px);line-height:1.05;margin:0}
+  .brand p{margin:4px 0 0;color:#dbe7f3;font-size:14px}
+  nav.main{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  nav.main .wrap{display:flex;gap:6px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  nav.main a{color:var(--navy);text-decoration:none;font-weight:700;font-size:14px;padding:8px 10px;border-radius:999px}
+  nav.main a:hover{background:#eef4fb}
+  .hero{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 55%,var(--sky) 100%);color:#fff;padding:42px 0 34px}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+  .hero h2{font-family:Georgia,serif;font-size:clamp(30px,5vw,52px);line-height:1.05;margin:0 0 12px}
+  .hero p.lead{font-size:18px;color:#e6f0fa;max-width:62ch;margin:0 0 18px}
+  .searchbox{background:#fff;border-radius:16px;padding:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .searchbox label{width:100%;font-weight:800;color:var(--navy);font-size:14px}
+  .searchbox input{flex:1;min-width:220px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:16px}
+  .btn{display:inline-block;background:var(--blue-cta);color:#fff;text-decoration:none;font-weight:800;padding:12px 18px;border-radius:10px;border:0;cursor:pointer;font-size:15px}
+  .btn.gold{background:var(--gold);color:#1c2b3a}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+  .hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:16px}
+  .hero-card h3{margin:0 0 8px;font-size:16px}
+  .hero-card ul{margin:8px 0 0;padding-left:18px;color:#e6f0fa;font-size:14px}
+  section{padding:28px 0}
+  .section-head{display:flex;flex-wrap:wrap;gap:10px;align-items:end;justify-content:space-between;margin-bottom:14px}
+  .section-head h2{font-family:Georgia,serif;font-size:clamp(24px,3.5vw,34px);margin:0;color:var(--navy)}
+  .section-head p{margin:4px 0 0;color:var(--muted);max-width:70ch}
+  .grid{display:grid;gap:14px}
+  .grid.tasks{grid-template-columns:repeat(4,1fr)}
+  .grid.services{grid-template-columns:repeat(3,1fr)}
+  .grid.two{grid-template-columns:1fr 1fr}
+  @media(max-width:980px){.grid.tasks{grid-template-columns:repeat(2,1fr)}.grid.services{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:640px){.grid.tasks,.grid.services,.grid.two{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+  .card h3{margin:0 0 6px;color:var(--navy);font-size:17px}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .card a.cardlink{display:inline-block;margin-top:10px;font-weight:800;text-decoration:none}
+  .pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;background:#eef4fb;color:var(--navy);padding:4px 8px;border-radius:999px;margin-bottom:8px}
+  .pill.warn{background:#fef3f2;color:var(--red)}
+  .pill.ok{background:#ecfdf3;color:var(--green)}
+  .list{margin:0;padding:0;list-style:none}
+  .list li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+  .list li:last-child{border-bottom:0}
+  .list strong{color:var(--navy)}
+  .meta{color:var(--muted);font-size:13px}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
+  th{background:#eef4fb;color:var(--navy)}
+  tr:last-child td{border-bottom:0}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:860px){.steps{grid-template-columns:1fr}}
+  .stepnum{width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;margin-bottom:8px}
+  .cta{background:var(--navy);color:#fff;border-radius:18px;padding:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+  .cta h2{margin:0;font-family:Georgia,serif}
+  .cta p{margin:6px 0 0;color:#dbe7f3;max-width:62ch}
+  footer.site{background:#0f2236;color:#dbe7f3;padding:26px 0 18px;margin-top:10px}
+  footer.site a{color:#fff}
+  .footgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px}
+  @media(max-width:860px){.footgrid{grid-template-columns:1fr}}
+  .footgrid h3{color:#fff;margin:0 0 8px;font-size:15px}
+  .footgrid ul{margin:0;padding-left:18px;font-size:14px}
+  .fine{border-top:1px solid rgba(255,255,255,.18);margin-top:18px;padding-top:14px;font-size:13px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+  .sample-note{background:#fff8e1;border:1px solid #f2d492;border-radius:12px;padding:12px 14px;font-size:14px}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="demo-strip"><strong>Demo mockup</strong> by Lexis Sapphire Studio for proposal review. Not the official Town website. Sample listings show layout only.</div>
+<div class="alert" role="alert">Emergency or urgent announcements appear here. <a href="#notices">See public notices</a></div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="topbar">
+      <span>Town Hall: 140 Spruce Street, Del Norte, CO 81132</span>
+      <span><a href="tel:+17196572708">719-657-2708</a> &nbsp;|&nbsp; <a href="#contact">Contact Town Hall</a></span>
+    </div>
+    <div class="brand">
+      <div class="seal" aria-hidden="true">DN</div>
+      <div>
+        <h1>Town of Del Norte, Colorado</h1>
+        <p>Official municipal information for residents, businesses, and visitors in Rio Grande County.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="main" aria-label="Main">
+  <div class="wrap">
+    <a href="#meetings">Meetings</a>
+    <a href="#notices">Notices</a>
+    <a href="#services">Services</a>
+    <a href="#forms">Forms</a>
+    <a href="#utilities">Utilities</a>
+    <a href="#calendar">Calendar</a>
+    <a href="#government">Government</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h2>Find Town information fast, on any phone.</h2>
+        <p class="lead">Agendas and minutes, public notices, utility information, permits, forms, and Town Hall contacts in one accessible place. Built so Town staff can post updates without a developer.</p>
+        <form class="searchbox" action="#services" method="get" role="search">
+          <label for="q">Search the Town website</label>
+          <input id="q" name="q" type="search" placeholder="Try: agenda, permit, utility, jobs" autocomplete="off">
+          <button class="btn" type="submit">Search</button>
+        </form>
+        <p style="margin:12px 0 0"><a class="btn gold" href="#forms">Get forms and applications</a> <a class="btn ghost" href="#meetings">See meetings</a></p>
+      </div>
+      <aside class="hero-card" aria-label="Quick facts">
+        <h3>At a glance</h3>
+        <ul>
+          <li>Town Hall: 140 Spruce Street, Del Norte, CO 81132</li>
+          <li>Phone: 719-657-2708</li>
+          <li>Domain stays Town-owned: delnortecolorado.com</li>
+          <li>Accessible, mobile-first design for all residents</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <section aria-labelledby="tasks-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="tasks-h">What do you need today?</h2>
+          <p>Top resident tasks first. Each card goes to a finished page with the next step, not a dead end.</p>
+        </div>
+      </div>
+      <div class="grid tasks">
+        <article class="card"><span class="pill">Meetings</span><h3>Agendas and minutes</h3><p>Council agendas, packets, minutes, and hearing notices in a searchable archive staff can update.</p><a class="cardlink" href="#meetings">View meetings</a></article>
+        <article class="card"><span class="pill warn">Notices</span><h3>Public notices</h3><p>Public notices, hearing notices, and urgent announcements posted in one place with dates.</p><a class="cardlink" href="#notices">Read notices</a></article>
+        <article class="card"><span class="pill">Utilities</span><h3>Utility information</h3><p>Utility services, billing help, and how to reach the right department without calling around.</p><a class="cardlink" href="#utilities">Utility help</a></article>
+        <article class="card"><span class="pill ok">Forms</span><h3>Forms and permits</h3><p>Downloadable forms, permit and licensing information, and clear submission instructions.</p><a class="cardlink" href="#forms">Get forms</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="meetings" aria-labelledby="meetings-h" style="padding-top:6px">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="meetings-h">Meetings, agendas, and minutes</h2>
+          <p>Sample layout only. In the live site, staff post each agenda and minutes file here with search and filters.</p>
+        </div>
+        <a class="btn" href="#calendar">Full calendar</a>
+      </div>
+      <div class="grid two">
+        <div class="card">
+          <h3>Upcoming meetings (sample)</h3>
+          <ul class="list">
+            <li><span><strong>Town Council meeting</strong><br><span class="meta">Agenda packet and public comment details</span></span><span class="meta">Sample date</span></li>
+            <li><span><strong>Public hearing</strong><br><span class="meta">Notice, documents, and how to participate</span></span><span class="meta">Sample date</span></li>
+            <li><span><strong>Board or commission meeting</strong><br><span class="meta">Agenda and supporting documents</span></span><span class="meta">Sample date</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Minutes archive (sample)</h3>
+          <ul class="list">
+            <li><span><strong>Approved minutes</strong><br><span class="meta">Search by year, board, or keyword</span></span><span class="meta">PDF</span></li>
+            <li><span><strong>Ordinances and resolutions</strong><br><span class="meta">Adopted documents in one library</span></span><span class="meta">PDF</span></li>
+            <li><span><strong>Meeting videos and links</strong><br><span class="meta">Watch or listen when available</span></span><span class="meta">Link</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notices" aria-labelledby="notices-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="notices-h">Public notices and announcements</h2>
+          <p>One feed for public notices, hearing notices, employment, and urgent updates. Emergency banner at the top of every page when needed.</p>
+        </div>
+      </div>
+      <div class="sample-note"><strong>How staff use this:</strong> post a notice once, it appears here, on the homepage, and in search. No developer needed. Accessibility checklist built into the posting form (headings, alt text, plain-language summary).</div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="services-h">Departments and services</h2>
+          <p>Every service named in the RFP gets a clear home with contact, hours, and next steps.</p>
+        </div>
+      </div>
+      <div class="grid services">
+        <article class="card"><h3>Town Council and staff</h3><p>Council information, staff directory, and contact paths for each department.</p><a class="cardlink" href="#government">Meet your Town government</a></article>
+        <article class="card"><h3>Permits and licensing</h3><p>Permit types, licensing information, required documents, and submission steps.</p><a class="cardlink" href="#forms">Start a permit</a></article>
+        <article class="card"><h3>Employment</h3><p>Current openings, job descriptions, and how to apply. Posted and removed by staff.</p><a class="cardlink" href="#forms">See openings</a></article>
+        <article class="card"><h3>Economic development</h3><p>Information for businesses considering Del Norte, with Town contacts and resources.</p><a class="cardlink" href="#contact">Talk to the Town</a></article>
+        <article class="card"><h3>Parks and recreation</h3><p>Parks information, facilities, and community programs with calendar links.</p><a class="cardlink" href="#calendar">Parks and events</a></article>
+        <article class="card"><h3>Frequently asked questions</h3><p>Plain-language answers to the questions Town Hall hears most, searchable on mobile.</p><a class="cardlink" href="#contact">Read FAQs</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="forms" aria-labelledby="forms-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="forms-h">Forms, applications, and documents</h2>
+          <p>Download, print, or submit online where the Town allows. Each form states who receives it and what happens next.</p>
+        </div>
+      </div>
+      <table>
+        <thead><tr><th>Form or document (sample titles)</th><th>What it is for</th><th>Next step</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Permit application</strong></td><td>Building and related permits</td><td>Download or submit, then Town review</td></tr>
+          <tr><td><strong>Business licensing</strong></td><td>New and renewal licensing</td><td>Complete form, attach documents</td></tr>
+          <tr><td><strong>Utility service request</strong></td><td>Start, stop, or transfer service</td><td>Submit online or at Town Hall</td></tr>
+          <tr><td><strong>Public records request</strong></td><td>Request Town documents</td><td>Submit request, Town responds per policy</td></tr>
+          <tr><td><strong>Employment application</strong></td><td>Apply for Town openings</td><td>Apply by posted deadline</td></tr>
+        </tbody>
+      </table>
+      <p class="meta" style="margin-top:10px">Sample titles show structure only. Live forms, fees, and deadlines come from the Town at build time.</p>
+    </div>
+  </section>
+
+  <section id="utilities" aria-labelledby="utilities-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="utilities-h">Utilities</h2>
+          <p>Utility information residents can act on without hunting: services, billing, outages, and who to call.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="card"><div class="stepnum">1</div><h3>Find your service</h3><p>See which utility services the Town provides and what each covers.</p></div>
+        <div class="card"><div class="stepnum">2</div><h3>Pay or get help</h3><p>Payment options, billing questions, and assistance information in plain language.</p></div>
+        <div class="card"><div class="stepnum">3</div><h3>Report a problem</h3><p>Outage and urgent issue contacts, with after-hours instructions when the Town provides them.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar" aria-labelledby="calendar-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="calendar-h">Town calendar and events</h2>
+          <p>Meetings, hearings, Town events, and community dates in one calendar staff can update in minutes.</p>
+        </div>
+      </div>
+      <div class="card">
+        <ul class="list">
+          <li><span><strong>Town events</strong><br><span class="meta">Community events with location and details</span></span><span class="meta">Calendar</span></li>
+          <li><span><strong>Meeting schedule</strong><br><span class="meta">Regular meeting dates linked to agendas</span></span><span class="meta">Calendar</span></li>
+          <li><span><strong>Deadlines</strong><br><span class="meta">Filing, payment, and application deadlines</span></span><span class="meta">Calendar</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="government" aria-labelledby="government-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="government-h">Government and transparency</h2>
+          <p>Council, ordinances, resolutions, budgets and documents where the Town publishes them, plus how decisions get made.</p>
+        </div>
+      </div>
+      <div class="grid services">
+        <article class="card"><h3>Town Council</h3><p>Council information, meeting schedule, agendas, minutes, and public comment guidance.</p></article>
+        <article class="card"><h3>Ordinances and resolutions</h3><p>Adopted ordinances and resolutions in a searchable document library.</p></article>
+        <article class="card"><h3>Staff directory</h3><p>Departments, staff contacts, and Town Hall hours. Updated by staff as roles change.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="how-h">Built for Town staff to run</h2>
+          <p>WordPress with simple templates, training, backups, security updates, and support. The Town owns the domain, content, and data.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="card"><div class="stepnum">1</div><h3>Post in minutes</h3><p>Add pages, agendas, notices, events, photos, and documents with guided forms.</p></div>
+        <div class="card"><div class="stepnum">2</div><h3>Accessible by default</h3><p>WCAG 2.1 AA templates, keyboard access, contrast checks, and staff accessibility guidance.</p></div>
+        <div class="card"><div class="stepnum">3</div><h3>Supported for 3 years</h3><p>Hosting, SSL, backups, security monitoring, and help by phone and email during the term.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contact-h">Visit or contact Town Hall</h2>
+          <p>140 Spruce Street, Del Norte, CO 81132 &nbsp;|&nbsp; 719-657-2708<br>Directions, hours, and department contacts live here in the finished site.</p>
+        </div>
+        <div>
+          <a class="btn gold" href="tel:+17196572708">Call Town Hall</a>
+          <a class="btn ghost" href="#forms">Get a form</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footgrid">
+      <div>
+        <h3>Town of Del Norte, Colorado</h3>
+        <p style="margin:0;font-size:14px">140 Spruce Street<br>Del Norte, CO 81132<br>719-657-2708</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="#meetings">Agendas and minutes</a></li>
+          <li><a href="#notices">Public notices</a></li>
+          <li><a href="#forms">Forms and permits</a></li>
+          <li><a href="#utilities">Utilities</a></li>
+          <li><a href="#calendar">Calendar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>About this mockup</h3>
+        <p style="margin:0;font-size:14px">Concept layout for proposal review. All Town facts shown come from the Town RFP. Sample listings are illustrative and will be replaced with Town content at build time.</p>
+      </div>
+    </div>
+    <div class="fine">
+      <span>Demo mockup. Not the official Town website.</span>
+      <span>Built by <a href="https://lexissapphirestudio.com/">Lexis Sapphire Studio</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
