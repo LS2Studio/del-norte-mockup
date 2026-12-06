@@ -135,7 +135,7 @@
 
 <nav class="main" aria-label="Main">
   <div class="wrap">
-    <a href="#pay">Pay Water Bill</a><a href="#meetings">Meetings</a><a href="#utilities">Utilities</a><a href="#permits">Permits and Fees</a><a href="#public-works">Public Works</a><a href="#government">Government</a><a href="#jobs">Jobs</a><a href="#webapp">Web App</a><a href="#contact">Contact</a>
+    <a href="#pay">Pay Water Bill</a><a href="#meetings">Meetings</a><a href="#utilities">Utilities</a><a href="#permits">Permits and Fees</a><a href="#public-works">Public Works</a><a href="#government">Government</a><a href="#jobs">Jobs</a><a href="#report">Report a Problem</a><a href="#portal">My Del Norte</a><a href="#webapp">Web App</a><a href="#contact">Contact</a>
   </div>
 </nav>
 
@@ -383,6 +383,103 @@
         <div class="box"><h3>Comprehensive Plan</h3><p>Rio Grande County and Town of Del Norte Comprehensive Plan update, with community input meetings, documents, and comment paths.</p></div>
         <div class="box"><h3>Start or grow a business</h3><p>Business License $50, Occupation Tax $250, zoning verification through Town Hall, permits through Rio Grande County. Parks note: Town parks water on Fridays under the watering schedule.</p></div>
       </div>
+    </div>
+  </section>
+
+  <section id="howdoi" aria-labelledby="howdoi-h">
+    <div class="wrap">
+      <div class="rule"><div><div class="kicker">How Do I</div><h2 id="howdoi-h">Access, pay, report, contact</h2><p>Organized by verb, the way residents think. Every task below is a finished-build feature shown here as front-end mockup only.</p></div></div>
+      <div class="cols three">
+        <div class="box"><h3>Access</h3><ul><li><a href="#meetings">Agendas, packets, minutes, video</a></li><li><a href="#code">Municipal Code and ordinances</a></li><li><a href="#forms">Form Center by department</a></li><li><a href="#transparency">Budgets and financial reports</a></li><li><a href="#government">Public records requests</a></li><li><a href="#calendar">Events and meetings calendar</a></li></ul></div>
+        <div class="box"><h3>Pay</h3><ul><li><a href="#pay">Water bill, official portal only</a></li><li><a href="#portal">My Del Norte account: statements, autopay, paperless</a></li><li><a href="#permits">Permits, licenses, fees</a></li><li>Phone and in-person options listed with each fee</li></ul></div>
+        <div class="box"><h3>Report and contact</h3><ul><li><a href="#report">Report a problem with tracking number</a></li><li><a href="#alerts">Text alerts, no app needed</a></li><li><a href="#emergency">Fire restrictions and road conditions</a></li><li><a href="#contact">Suggestion box and public comment</a></li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="alerts" aria-labelledby="alerts-h">
+    <div class="wrap">
+      <div class="rule"><div><div class="kicker">Text alerts, no app needed</div><h2 id="alerts-h">Text the Town, get Town updates</h2><p>Modeled on Monte Vista TextMyGov, built for Del Norte. Mockup only: no texts are sent from this page. Finished build uses a Town texting provider at pass-through cost, disclosed before purchase.</p></div></div>
+      <div class="cols two">
+        <div class="box"><h3>Sign up for notifications</h3><p>Text <strong>DELNORTE</strong> to the Town short code (assigned at build) for street closures, water line breaks, watering changes, mosquito spraying, meeting notices, and emergency alerts. Reply STOP to end. One-way alerts only.</p><p style="margin:0"><span class="chip" style="display:inline-block;background:var(--sand);padding:4px 8px;border-radius:99px;font-size:12px;font-weight:700;color:var(--pine)">Demo only, no signup runs here</span></p></div>
+        <div class="box"><h3>Ask or report by text</h3><p>Text <strong>Hi</strong> to the Town two-way number (assigned at build), then a keyword: <strong>Permits</strong>, <strong>Bill Pay</strong>, <strong>Watering</strong>, <strong>Meetings</strong>, <strong>Contact</strong>. Text <strong>REPORT</strong> to start a service request. Same requests as the web form below, tracked to Town Hall and Public Works.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portal" aria-labelledby="portal-h">
+    <div class="wrap">
+      <div class="rule"><div><div class="kicker">My Del Norte portal</div><h2 id="portal-h">Your utility account in one place</h2><p>Modeled on Monte Vista Xpress Bill Pay and Pagosa MyPagosa. Front-end concept only: no login, balance, or payment runs in this mockup. Finished build connects to the Town payment provider confirmed in the proposal questions.</p></div></div>
+      <div class="appgrid">
+        <div class="phone"><div class="bar"></div><h3>Statements</h3><p>View current and past utility statements, usage, and payment history, 24 hours a day.</p><span class="chip">Concept</span></div>
+        <div class="phone"><div class="bar"></div><h3>Autopay and paperless</h3><p>Enroll in autopay, schedule one-time payments, choose paperless bills by email.</p><span class="chip">Concept</span></div>
+        <div class="phone"><div class="bar"></div><h3>Secure sign-in</h3><p>Passkey sign-in like Monte Vista, plus standard password and Town Hall help at 719-657-2708.</p><span class="chip">Concept</span></div>
+        <div class="phone"><div class="bar"></div><h3>Pay safely</h3><p>Every payment path carries the Town DOXO warning and links only to the official Colorado portal or the Town provider.</p><span class="chip">Concept</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="report" aria-labelledby="report-h">
+    <div class="wrap">
+      <div class="rule"><div><div class="kicker">Citizen request center</div><h2 id="report-h">Report a problem</h2><p>Modeled on Monte Vista Report Issue and Pagosa iWorQ Citizen Input. Demo form only: nothing is submitted. Finished build routes to Public Works and Town Hall with a tracking number and status updates by text or email.</p></div></div>
+      <div class="cols side">
+        <form class="box" onsubmit="return false" aria-label="Report a problem demo form">
+          <h3>New request (demo)</h3>
+          <p><label><strong>Problem type</strong><br><select style="width:100%;padding:10px;border:1px solid var(--line2);border-radius:6px;margin-top:5px"><option>Water leak or sewer problem</option><option>Pothole or street repair</option><option>Sidewalk or drainage hazard</option><option>Street sign or streetlight outage</option><option>Snow or ice</option><option>Tree trimming in right-of-way</option><option>Other</option></select></label></p>
+          <p><label><strong>Location</strong><br><input type="text" placeholder="Street address or nearest cross street" style="width:100%;padding:10px;border:1px solid var(--line2);border-radius:6px;margin-top:5px"></label></p>
+          <p><label><strong>Details</strong><br><textarea rows="3" placeholder="What happened, when, any photo to add at build" style="width:100%;padding:10px;border:1px solid var(--line2);border-radius:6px;margin-top:5px"></textarea></label></p>
+          <p style="margin:0"><button class="btn" type="submit">Submit request (demo)</button> <span style="font-size:12.5px;color:var(--muted)">Demo tracking number: DN-2026-0000</span></p>
+        </form>
+        <div>
+          <div class="warnbox" style="margin-bottom:12px"><strong>Water or sewer emergency?</strong> Do not use this form. Call Public Works emergency at <a href="tel:+17198509911">719-850-9911</a> after hours, Town Hall <a href="tel:+17196572708">719-657-2708</a> in business hours. Life-threatening emergency: 911.</div>
+          <div class="box"><h3>How requests work</h3><p>1. Submit online, by text, or in the web app.<br>2. Get a tracking number.<br>3. Public Works updates status: received, scheduled, complete.<br>4. Town Hall sees every open request in one list.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="forms" aria-labelledby="forms-h">
+    <div class="wrap">
+      <div class="rule"><div><div class="kicker">Form Center and Agenda Center</div><h2 id="forms-h">Every form, every board, one library</h2><p>Modeled on Buena Vista Form Center and Agenda Center and Monte Vista forms by department.</p></div></div>
+      <div class="cols two">
+        <div class="twrap"><table><thead><tr><th>Form Center</th><th>Forms</th></tr></thead><tbody>
+          <tr><td><strong>Town Clerk</strong></td><td>Records request, liquor license, public comment, suggestion box</td></tr>
+          <tr><td><strong>Utilities</strong></td><td>Start/stop service, paperless billing, autopay, renter agreement</td></tr>
+          <tr><td><strong>Permits</strong></td><td>Site Zoning Verification, building, conditional use, variance, business license</td></tr>
+          <tr><td><strong>Public Works</strong></td><td>Service request, water line reporting, cemetery</td></tr>
+          <tr><td><strong>Boards</strong></td><td>Letters of interest, Planning Commission, Public Arts Commission</td></tr>
+        </tbody></table></div>
+        <div class="twrap"><table><thead><tr><th>Agenda Center</th><th>Archive</th></tr></thead><tbody>
+          <tr><td><strong>Town Board</strong></td><td>Agendas, packets, minutes, video by date</td></tr>
+          <tr><td><strong>Planning Commission</strong></td><td>Agendas, minutes, applications</td></tr>
+          <tr><td><strong>Public Hearings</strong></td><td>Notices, documents, participation</td></tr>
+          <tr><td><strong>Work Sessions</strong></td><td>Notices and materials</td></tr>
+          <tr><td><strong>Ordinances</strong></td><td>Adopted ordinances and resolutions</td></tr>
+        </tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="transparency" aria-labelledby="trans-h">
+    <div class="wrap">
+      <div class="rule"><div><div class="kicker">Transparency</div><h2 id="trans-h">Budgets, bids, and Town reports</h2><p>Modeled on Pagosa budgets and bids shelf and South Fork weekly reports. Documents are Town-provided at build time. Nothing is invented here.</p></div></div>
+      <div class="cols three">
+        <div class="box"><h3>Budgets and financials</h3><p>Annual budget, financial reports, fee schedule, and water quality reports in one library, searchable by year.</p></div>
+        <div class="box"><h3>Bids and RFPs</h3><p>Current solicitations with deadlines, questions, and submission instructions. This website RFP, due December 28, 2026, would post here.</p></div>
+        <div class="box"><h3>Town reports</h3><p>Public Works updates, police and public safety notices, road conditions, and fire restrictions, posted by staff on a regular cadence.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="emergency" aria-labelledby="emerg-h">
+    <div class="wrap">
+      <div class="rule"><div><div class="kicker">Emergency hub</div><h2 id="emerg-h">Alerts, fire, roads, and recovery</h2><p>Modeled on Pagosa flood recovery and South Fork fire and road pages. In an emergency, this section becomes the Town front door.</p></div></div>
+      <div class="cols three">
+        <div class="box"><h3>Emergency notifications</h3><p>Sign up for text and email alerts for boil water, disaster declarations, evacuations, and road closures. County alerts linked with Town alerts.</p></div>
+        <div class="box"><h3>Fire restrictions and roads</h3><p>Current fire restrictions, road conditions, snow removal status, and Highway 160 updates in one place.</p></div>
+        <div class="box"><h3>Recovery resources</h3><p>Disaster Assistance Center locations, declarations, assistance programs, and Town updates, like the October 23, 2026 declaration posted today.</p></div>
+      </div>
+      <div class="infobox" style="margin-top:12px"><strong>Accessibility statement:</strong> The Town of Del Norte is committed to digital accessibility for people with disabilities. The finished site follows WCAG 2.1 AA for federal and Colorado requirements, with keyboard access, contrast checks, alt-text guidance, and accessible documents. If you encounter a barrier, contact Town Hall at 719-657-2708 for assistance. Modeled on the South Fork accessibility statement pattern.</div>
     </div>
   </section>
 
