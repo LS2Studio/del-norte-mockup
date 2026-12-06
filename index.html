@@ -4,109 +4,157 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Town of Del Norte, Colorado, Municipal Website Mockup by Lexis Sapphire Studio</title>
-<meta name="description" content="Mockup concept for the Town of Del Norte municipal website: meetings, notices, utilities, permits, forms, calendar, and Town Hall contact in one accessible, mobile-first site.">
+<meta name="description" content="Mockup concept for the Town of Del Norte municipal website: pay water bill, meetings, utilities, permits, fees, public works, and Town Hall contact in one accessible, mobile-first site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#16324f; --navy2:#1f4a6b; --sky:#2f7fb8; --gold:#c9a227; --gold2:#e8c85a;
-    --paper:#f7f5ef; --card:#ffffff; --ink:#1c2b3a; --muted:#5a6b7d; --line:#d9e2ec;
-    --green:#2e7d4f; --red:#b42318; --blue-cta:#2563eb; --radius:14px;
+    --pine:#142e3d; --pine2:#1d435c; --river:#1b7f8e; --river2:#2aa5b8; --gold:#c9a227; --gold2:#e8c85a;
+    --sand:#f6f1e7; --paper:#fdfbf7; --card:#ffffff; --ink:#1c2b3a; --muted:#5a6b7d; --line:#dfe6ee;
+    --green:#257a4b; --red:#b42318; --blue-cta:#2563eb; --radius:16px; --shadow:0 10px 30px rgba(20,46,61,.12);
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
   a{color:var(--blue-cta)}
-  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+  a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
   .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
-  .skip:focus{left:12px;top:12px;width:auto;height:auto;background:#fff;color:var(--navy);padding:10px 14px;border-radius:10px;z-index:10000}
-  .demo-strip{background:#111827;color:#fff;text-align:center;padding:9px 14px;font-size:13px;letter-spacing:.02em}
+  .skip:focus{left:12px;top:12px;width:auto;height:auto;background:#fff;color:var(--pine);padding:10px 14px;border-radius:10px;z-index:10000}
+  .demo-strip{background:#111827;color:#fff;text-align:center;padding:9px 14px;font-size:13px}
   .demo-strip strong{color:var(--gold2)}
   .alert{background:var(--red);color:#fff;padding:10px 16px;text-align:center;font-size:14px}
-  .alert a{color:#fff;text-decoration:underline}
-  header.site{background:var(--navy);color:#fff}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
-  .topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 0;font-size:13px;color:#dbe7f3}
-  .topbar a{color:#fff}
-  .brand{display:flex;gap:14px;align-items:center;padding:10px 0 16px}
-  .seal{width:58px;height:58px;border-radius:50%;background:linear-gradient(145deg,var(--gold2),var(--gold));color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;border:3px solid #fff;flex:0 0 auto}
-  .brand h1{font-family:Georgia,serif;font-size:clamp(24px,4vw,38px);line-height:1.05;margin:0}
-  .brand p{margin:4px 0 0;color:#dbe7f3;font-size:14px}
-  nav.main{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
-  nav.main .wrap{display:flex;gap:6px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
-  nav.main a{color:var(--navy);text-decoration:none;font-weight:700;font-size:14px;padding:8px 10px;border-radius:999px}
+  .alert a{color:#fff;text-decoration:underline;font-weight:700}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 18px}
+  header.site{background:var(--pine);color:#fff}
+  .topbar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:10px 0;font-size:13px;color:#d5e5ef}
+  .topbar a{color:#fff;font-weight:600}
+  .brand{display:flex;gap:14px;align-items:center;padding:8px 0 14px}
+  .seal{width:60px;height:60px;border-radius:50%;background:linear-gradient(145deg,var(--gold2),var(--gold));color:var(--pine);display:flex;align-items:center;justify-content:center;font-family:Fraunces,Georgia,serif;font-weight:900;font-size:19px;border:3px solid #fff;flex:0 0 auto}
+  .brand h1{font-family:Fraunces,Georgia,serif;font-size:clamp(25px,4.2vw,40px);line-height:1.05;margin:0;font-weight:900}
+  .brand p{margin:4px 0 0;color:#d5e5ef;font-size:14px}
+  nav.main{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:60;box-shadow:0 2px 10px rgba(20,46,61,.06)}
+  nav.main .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  nav.main a{color:var(--pine);text-decoration:none;font-weight:700;font-size:14px;padding:8px 11px;border-radius:999px}
   nav.main a:hover{background:#eef4fb}
-  .hero{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 55%,var(--sky) 100%);color:#fff;padding:42px 0 34px}
-  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start}
-  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
-  .hero h2{font-family:Georgia,serif;font-size:clamp(30px,5vw,52px);line-height:1.05;margin:0 0 12px}
-  .hero p.lead{font-size:18px;color:#e6f0fa;max-width:62ch;margin:0 0 18px}
-  .searchbox{background:#fff;border-radius:16px;padding:14px;display:flex;gap:10px;flex-wrap:wrap}
-  .searchbox label{width:100%;font-weight:800;color:var(--navy);font-size:14px}
-  .searchbox input{flex:1;min-width:220px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:16px}
+  .hero{position:relative;color:#fff;background:var(--pine)}
+  .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+  .hero-shade{position:absolute;inset:0;background:linear-gradient(100deg,rgba(20,46,61,.92) 0%,rgba(20,46,61,.78) 52%,rgba(27,127,142,.55) 100%)}
+  .hero-inner{position:relative;padding:44px 0 30px}
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:start}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  .eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+  .hero h2{font-family:Fraunces,Georgia,serif;font-size:clamp(32px,5.4vw,56px);line-height:1.02;margin:12px 0;font-weight:900}
+  .hero p.lead{font-size:18px;color:#e8f2f8;max-width:60ch;margin:0 0 16px}
+  .searchbox{background:#fff;border-radius:16px;padding:14px;box-shadow:var(--shadow)}
+  .searchbox label{display:block;font-weight:800;color:var(--pine);font-size:14px;margin-bottom:8px}
+  .search-row{display:flex;gap:10px;flex-wrap:wrap}
+  .search-row input{flex:1;min-width:220px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:16px}
   .btn{display:inline-block;background:var(--blue-cta);color:#fff;text-decoration:none;font-weight:800;padding:12px 18px;border-radius:10px;border:0;cursor:pointer;font-size:15px}
   .btn.gold{background:var(--gold);color:#1c2b3a}
-  .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
-  .hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:16px}
-  .hero-card h3{margin:0 0 8px;font-size:16px}
-  .hero-card ul{margin:8px 0 0;padding-left:18px;color:#e6f0fa;font-size:14px}
-  section{padding:28px 0}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.65)}
+  .btn.dark{background:var(--pine)}
+  .hall-card{background:#fff;color:var(--ink);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+  .hall-card img{width:100%;height:170px;object-fit:cover;display:block}
+  .hall-card .pad{padding:14px 16px}
+  .hall-card h3{margin:0 0 4px;font-family:Fraunces,Georgia,serif;color:var(--pine)}
+  .hall-card p{margin:0;font-size:14px;color:var(--muted)}
+  .quickbar{background:#fff;border-bottom:1px solid var(--line)}
+  .quickbar .wrap{display:grid;grid-template-columns:repeat(7,1fr);gap:0;padding-top:0;padding-bottom:0}
+  @media(max-width:980px){.quickbar .wrap{grid-template-columns:repeat(4,1fr)}}
+  @media(max-width:560px){.quickbar .wrap{grid-template-columns:repeat(2,1fr)}}
+  .quickbar a{display:flex;flex-direction:column;gap:2px;align-items:center;text-align:center;padding:14px 8px;color:var(--pine);text-decoration:none;font-weight:800;font-size:13px;border-right:1px solid var(--line)}
+  .quickbar a:last-child{border-right:0}
+  .quickbar a span{font-weight:600;color:var(--muted);font-size:12px}
+  .quickbar a:hover{background:#f2f7fc}
+  section{padding:30px 0}
   .section-head{display:flex;flex-wrap:wrap;gap:10px;align-items:end;justify-content:space-between;margin-bottom:14px}
-  .section-head h2{font-family:Georgia,serif;font-size:clamp(24px,3.5vw,34px);margin:0;color:var(--navy)}
-  .section-head p{margin:4px 0 0;color:var(--muted);max-width:70ch}
+  .section-head h2{font-family:Fraunces,Georgia,serif;font-size:clamp(25px,3.6vw,36px);margin:0;color:var(--pine);font-weight:900}
+  .section-head p{margin:4px 0 0;color:var(--muted);max-width:72ch}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--river)}
   .grid{display:grid;gap:14px}
   .grid.tasks{grid-template-columns:repeat(4,1fr)}
   .grid.services{grid-template-columns:repeat(3,1fr)}
   .grid.two{grid-template-columns:1fr 1fr}
-  @media(max-width:980px){.grid.tasks{grid-template-columns:repeat(2,1fr)}.grid.services{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:640px){.grid.tasks,.grid.services,.grid.two{grid-template-columns:1fr}}
+  .grid.three{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:980px){.grid.tasks{grid-template-columns:repeat(2,1fr)}.grid.services,.grid.three{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:640px){.grid.tasks,.grid.services,.grid.two,.grid.three{grid-template-columns:1fr}}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-  .card h3{margin:0 0 6px;color:var(--navy);font-size:17px}
+  .card.photo{padding:0;overflow:hidden}
+  .card.photo img{width:100%;height:150px;object-fit:cover;display:block}
+  .card.photo .pad{padding:14px 16px}
+  .card h3{margin:0 0 6px;color:var(--pine);font-size:17px}
   .card p{margin:0;color:var(--muted);font-size:14px}
   .card a.cardlink{display:inline-block;margin-top:10px;font-weight:800;text-decoration:none}
-  .pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;background:#eef4fb;color:var(--navy);padding:4px 8px;border-radius:999px;margin-bottom:8px}
+  .pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;background:#eef4fb;color:var(--pine);padding:4px 8px;border-radius:999px;margin-bottom:8px}
   .pill.warn{background:#fef3f2;color:var(--red)}
   .pill.ok{background:#ecfdf3;color:var(--green)}
+  .pill.gold{background:#fdf6e0;color:#7a5c00}
   .list{margin:0;padding:0;list-style:none}
   .list li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
   .list li:last-child{border-bottom:0}
-  .list strong{color:var(--navy)}
+  .list strong{color:var(--pine)}
   .meta{color:var(--muted);font-size:13px}
+  .datebadge{flex:0 0 auto;text-align:center;background:var(--pine);color:#fff;border-radius:12px;padding:8px 10px;min-width:64px}
+  .datebadge b{display:block;font-size:20px;line-height:1}
+  .datebadge span{font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+  .meetrow{display:flex;gap:14px;align-items:flex-start}
   table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-  th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
-  th{background:#eef4fb;color:var(--navy)}
+  th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
+  th{background:#eef4fb;color:var(--pine)}
   tr:last-child td{border-bottom:0}
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  @media(max-width:860px){.steps{grid-template-columns:1fr}}
-  .stepnum{width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;margin-bottom:8px}
-  .cta{background:var(--navy);color:#fff;border-radius:18px;padding:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
-  .cta h2{margin:0;font-family:Georgia,serif}
-  .cta p{margin:6px 0 0;color:#dbe7f3;max-width:62ch}
-  footer.site{background:#0f2236;color:#dbe7f3;padding:26px 0 18px;margin-top:10px}
+  .table-wrap{overflow-x:auto;border-radius:12px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--pine);color:#fff;border-radius:var(--radius);padding:16px}
+  .stat b{font-family:Fraunces,Georgia,serif;font-size:30px;display:block;line-height:1}
+  .stat span{font-size:13px;color:#d5e5ef}
+  .warnbox{background:#fef3f2;border:1px solid #f3c6c1;border-radius:12px;padding:12px 14px;font-size:14px}
+  .notebox{background:#fff8e1;border:1px solid #f2d492;border-radius:12px;padding:12px 14px;font-size:14px}
+  .infobox{background:#eef7f9;border:1px solid #bfe3ea;border-radius:12px;padding:12px 14px;font-size:14px}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 14px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:800;color:var(--pine);padding:10px 0}
+  details p{margin:0 0 12px;color:var(--muted);font-size:14px}
+  .feature{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  @media(max-width:860px){.feature{grid-template-columns:1fr}}
+  .feature img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block}
+  .feature .pad{padding:22px}
+  .feature h3{font-family:Fraunces,Georgia,serif;font-size:26px;margin:0 0 8px;color:var(--pine)}
+  .cta{background:var(--pine);color:#fff;border-radius:18px;padding:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+  .cta h2{margin:0;font-family:Fraunces,Georgia,serif}
+  .cta p{margin:6px 0 0;color:#d5e5ef;max-width:62ch}
+  .sticky-call{position:fixed;left:12px;right:12px;bottom:12px;z-index:80;display:none;gap:10px}
+  .sticky-call a{flex:1;text-align:center;box-shadow:var(--shadow)}
+  @media(max-width:700px){.sticky-call{display:flex}body{padding-bottom:74px}}
+  footer.site{background:#0d2233;color:#d5e5ef;padding:28px 0 20px;margin-top:10px}
   footer.site a{color:#fff}
-  .footgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px}
-  @media(max-width:860px){.footgrid{grid-template-columns:1fr}}
+  .footgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:18px}
+  @media(max-width:980px){.footgrid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.footgrid{grid-template-columns:1fr}}
   .footgrid h3{color:#fff;margin:0 0 8px;font-size:15px}
   .footgrid ul{margin:0;padding-left:18px;font-size:14px}
+  .footgrid p{font-size:14px;margin:0}
   .fine{border-top:1px solid rgba(255,255,255,.18);margin-top:18px;padding-top:14px;font-size:13px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
-  .sample-note{background:#fff8e1;border:1px solid #f2d492;border-radius:12px;padding:12px 14px;font-size:14px}
+  .hidden-card{display:none !important}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<div class="demo-strip"><strong>Demo mockup</strong> by Lexis Sapphire Studio for proposal review. Not the official Town website. Sample listings show layout only.</div>
-<div class="alert" role="alert">Emergency or urgent announcements appear here. <a href="#notices">See public notices</a></div>
+<div class="demo-strip"><strong>Demo mockup</strong> by Lexis Sapphire Studio for proposal review. Not the official Town website. Town facts below come from delnortecolorado.com and the Town RFP.</div>
+<div class="alert" role="alert">Water or sewer emergency after hours: call <a href="tel:+17198509911">719-850-9911</a>. For emergencies, call 911.</div>
 
 <header class="site">
   <div class="wrap">
     <div class="topbar">
-      <span>Town Hall: 140 Spruce Street, Del Norte, CO 81132</span>
-      <span><a href="tel:+17196572708">719-657-2708</a> &nbsp;|&nbsp; <a href="#contact">Contact Town Hall</a></span>
+      <span>Town Hall: 140 Spruce Street, PO Box 249, Del Norte, CO 81132</span>
+      <span><a href="tel:+17196572708">719-657-2708</a> &nbsp;|&nbsp; <a href="#contact">Contact Town Hall</a> &nbsp;|&nbsp; <a href="#faq">FAQs</a></span>
     </div>
     <div class="brand">
       <div class="seal" aria-hidden="true">DN</div>
       <div>
         <h1>Town of Del Norte, Colorado</h1>
-        <p>Official municipal information for residents, businesses, and visitors in Rio Grande County.</p>
+        <p>Statutory town in Rio Grande County, on the Rio Grande in the San Luis Valley. Incorporated 1872.</p>
       </div>
     </div>
   </div>
@@ -114,39 +162,57 @@
 
 <nav class="main" aria-label="Main">
   <div class="wrap">
+    <a href="#pay">Pay Water Bill</a>
     <a href="#meetings">Meetings</a>
-    <a href="#notices">Notices</a>
-    <a href="#services">Services</a>
-    <a href="#forms">Forms</a>
     <a href="#utilities">Utilities</a>
-    <a href="#calendar">Calendar</a>
+    <a href="#permits">Permits and Fees</a>
+    <a href="#public-works">Public Works</a>
     <a href="#government">Government</a>
+    <a href="#riverfront">Riverfront</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
 
 <main id="main">
   <div class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <h2>Find Town information fast, on any phone.</h2>
-        <p class="lead">Agendas and minutes, public notices, utility information, permits, forms, and Town Hall contacts in one accessible place. Built so Town staff can post updates without a developer.</p>
-        <form class="searchbox" action="#services" method="get" role="search">
-          <label for="q">Search the Town website</label>
-          <input id="q" name="q" type="search" placeholder="Try: agenda, permit, utility, jobs" autocomplete="off">
-          <button class="btn" type="submit">Search</button>
-        </form>
-        <p style="margin:12px 0 0"><a class="btn gold" href="#forms">Get forms and applications</a> <a class="btn ghost" href="#meetings">See meetings</a></p>
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80&auto=format&fit=crop" alt="Colorado mountain landscape at sunrise">
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Official Town information, rebuilt for phones</span>
+          <h2>Pay a bill, find a meeting, get a permit. In under a minute.</h2>
+          <p class="lead">Agendas, minutes, utility rates, watering days, permits, fees, and Town Hall contacts in one accessible place. Built so Town staff can post updates without a developer.</p>
+          <form class="searchbox" id="site-search" role="search">
+            <label for="q">Search Town services</label>
+            <div class="search-row">
+              <input id="q" name="q" type="search" placeholder="Try: water bill, agenda, permit, watering" autocomplete="off">
+              <button class="btn" type="submit">Search</button>
+            </div>
+            <p class="meta" style="margin:8px 0 0">Demo search filters the service cards below. The live site searches pages, documents, agendas, and forms.</p>
+          </form>
+          <p style="margin:14px 0 0"><a class="btn gold" href="#pay">Pay water bill</a> <a class="btn ghost" href="#meetings">Next meetings</a></p>
+        </div>
+        <aside class="hall-card" aria-label="Town Hall">
+          <img src="https://www.delnortecolorado.com/wp-content/uploads/2021/10/TownHall.jpg" alt="Del Norte Town Hall building">
+          <div class="pad">
+            <h3>Del Norte Town Hall</h3>
+            <p>140 Spruce Street, Del Norte, CO 81132<br>Phone: <a href="tel:+17196572708">719-657-2708</a><br>Public records, liquor licensing, elections, and Town Board minutes are handled through the Town Clerk at Town Hall.</p>
+          </div>
+        </aside>
       </div>
-      <aside class="hero-card" aria-label="Quick facts">
-        <h3>At a glance</h3>
-        <ul>
-          <li>Town Hall: 140 Spruce Street, Del Norte, CO 81132</li>
-          <li>Phone: 719-657-2708</li>
-          <li>Domain stays Town-owned: delnortecolorado.com</li>
-          <li>Accessible, mobile-first design for all residents</li>
-        </ul>
-      </aside>
+    </div>
+  </div>
+
+  <div class="quickbar" aria-label="Quick actions">
+    <div class="wrap">
+      <a href="#pay">Pay Water Bill<span>Official portal</span></a>
+      <a href="#permits">Permits and Forms<span>Fees included</span></a>
+      <a href="#meetings">Calendar<span>Meetings and hearings</span></a>
+      <a href="#government">Municipal Code<span>Ordinances</span></a>
+      <a href="#public-works">Maintenance<span>Report a problem</span></a>
+      <a href="#utilities">Utilities<span>Rates and watering</span></a>
+      <a href="#contact">Town Talk<span>News and notices</span></a>
     </div>
   </div>
 
@@ -154,99 +220,68 @@
     <div class="wrap">
       <div class="section-head">
         <div>
+          <div class="kicker">Start here</div>
           <h2 id="tasks-h">What do you need today?</h2>
-          <p>Top resident tasks first. Each card goes to a finished page with the next step, not a dead end.</p>
+          <p>Top resident tasks first, using the same quick links residents use on the current site today.</p>
         </div>
       </div>
-      <div class="grid tasks">
-        <article class="card"><span class="pill">Meetings</span><h3>Agendas and minutes</h3><p>Council agendas, packets, minutes, and hearing notices in a searchable archive staff can update.</p><a class="cardlink" href="#meetings">View meetings</a></article>
-        <article class="card"><span class="pill warn">Notices</span><h3>Public notices</h3><p>Public notices, hearing notices, and urgent announcements posted in one place with dates.</p><a class="cardlink" href="#notices">Read notices</a></article>
-        <article class="card"><span class="pill">Utilities</span><h3>Utility information</h3><p>Utility services, billing help, and how to reach the right department without calling around.</p><a class="cardlink" href="#utilities">Utility help</a></article>
-        <article class="card"><span class="pill ok">Forms</span><h3>Forms and permits</h3><p>Downloadable forms, permit and licensing information, and clear submission instructions.</p><a class="cardlink" href="#forms">Get forms</a></article>
+      <div class="grid tasks" id="service-grid">
+        <article class="card service-card" data-search="pay water bill utilities payment colorado portal doxo"><span class="pill ok">Utilities</span><h3>Pay your water bill</h3><p>Use the Town official payment portal only. The Town is not affiliated with DOXO.com.</p><a class="cardlink" href="#pay">Pay now</a></article>
+        <article class="card service-card" data-search="agenda minutes town board meeting planning commission hearing"><span class="pill">Meetings</span><h3>Agendas and minutes</h3><p>Town Board meets the second Wednesday each month at 6 p.m. Planning Commission meets the third Tuesday at 5 p.m.</p><a class="cardlink" href="#meetings">View meetings</a></article>
+        <article class="card service-card" data-search="permit building zoning license fee schedule county"><span class="pill gold">Permits</span><h3>Permits and licensing</h3><p>Site Zoning Verification through Town Hall first, then Rio Grande County Building Department. Fees listed below.</p><a class="cardlink" href="#permits">Permit steps and fees</a></article>
+        <article class="card service-card" data-search="watering days mosquito weed emergency sewer public works"><span class="pill warn">Notices</span><h3>Watering and alerts</h3><p>Watering days by Highway 160, mosquito spraying in summer, and after-hours water emergency number.</p><a class="cardlink" href="#utilities">See current notices</a></article>
+      </div>
+      <p class="meta" id="search-status" aria-live="polite" style="margin-top:10px"></p>
+    </div>
+  </section>
+
+  <section id="pay" aria-labelledby="pay-h" style="padding-top:6px">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Utilities billing</div>
+          <h2 id="pay-h">Pay your Town utility bill safely</h2>
+          <p>The Town warns residents not to pay through DOXO.com. The only official online portal is the State of Colorado payment site for Del Norte.</p>
+        </div>
+        <a class="btn gold" href="https://www.colorado.gov/payment/delnorte">Official payment portal</a>
+      </div>
+      <div class="grid two">
+        <div class="warnbox"><strong>Payment alert from the Town:</strong> Do not use DOXO.com to pay Del Norte utilities. The Town is not affiliated with that site. Pay only at <a href="https://www.colorado.gov/payment/delnorte">colorado.gov/payment/delnorte</a> or through Town Hall at 719-657-2708.</div>
+        <div class="infobox"><strong>Need help with a bill?</strong> Call Town Hall at 719-657-2708 during business hours. For water or sewer emergencies after hours, call 719-850-9911.</div>
       </div>
     </div>
   </section>
 
-  <section id="meetings" aria-labelledby="meetings-h" style="padding-top:6px">
+  <section id="meetings" aria-labelledby="meetings-h">
     <div class="wrap">
       <div class="section-head">
         <div>
+          <div class="kicker">Government in public</div>
           <h2 id="meetings-h">Meetings, agendas, and minutes</h2>
-          <p>Sample layout only. In the live site, staff post each agenda and minutes file here with search and filters.</p>
+          <p>Regular cadence from the Town Clerk: Town Board on the second Wednesday of each month, minutes recorded by the Town Clerk. Planning Commission on the third Tuesday at 5 p.m. Dates below follow that cadence. Confirm the posted agenda before attending.</p>
         </div>
-        <a class="btn" href="#calendar">Full calendar</a>
       </div>
       <div class="grid two">
         <div class="card">
-          <h3>Upcoming meetings (sample)</h3>
+          <h3>Next regular meetings by cadence</h3>
           <ul class="list">
-            <li><span><strong>Town Council meeting</strong><br><span class="meta">Agenda packet and public comment details</span></span><span class="meta">Sample date</span></li>
-            <li><span><strong>Public hearing</strong><br><span class="meta">Notice, documents, and how to participate</span></span><span class="meta">Sample date</span></li>
-            <li><span><strong>Board or commission meeting</strong><br><span class="meta">Agenda and supporting documents</span></span><span class="meta">Sample date</span></li>
+            <li><div class="meetrow"><div class="datebadge"><b>9</b><span>Dec</span></div><span><strong>Town Board Meeting, 6 p.m.</strong><br><span class="meta">Wednesday, December 9, 2026, Town Hall, 140 Spruce Street. Agenda packet posted here in the live site.</span></span></div></li>
+            <li><div class="meetrow"><div class="datebadge"><b>15</b><span>Dec</span></div><span><strong>Planning Commission, 5 p.m.</strong><br><span class="meta">Tuesday, December 15, 2026. Reviews subdivision proposals, zoning, and conditional use applications.</span></span></div></li>
+            <li><div class="meetrow"><div class="datebadge"><b>13</b><span>Jan</span></div><span><strong>Town Board Meeting, 6 p.m.</strong><br><span class="meta">Wednesday, January 13, 2027, Town Hall. Special meetings are scheduled as needed.</span></span></div></li>
+            <li><div class="meetrow"><div class="datebadge"><b>19</b><span>Jan</span></div><span><strong>Planning Commission, 5 p.m.</strong><br><span class="meta">Tuesday, January 19, 2027.</span></span></div></li>
           </ul>
         </div>
         <div class="card">
-          <h3>Minutes archive (sample)</h3>
+          <h3>Documents library</h3>
           <ul class="list">
-            <li><span><strong>Approved minutes</strong><br><span class="meta">Search by year, board, or keyword</span></span><span class="meta">PDF</span></li>
-            <li><span><strong>Ordinances and resolutions</strong><br><span class="meta">Adopted documents in one library</span></span><span class="meta">PDF</span></li>
-            <li><span><strong>Meeting videos and links</strong><br><span class="meta">Watch or listen when available</span></span><span class="meta">Link</span></li>
+            <li><span><strong>Agendas and packets</strong><br><span class="meta">Search by board, date, or keyword</span></span><span class="meta">PDF</span></li>
+            <li><span><strong>Approved minutes</strong><br><span class="meta">Recorded by the Town Clerk for every Town Board meeting</span></span><span class="meta">PDF</span></li>
+            <li><span><strong>Ordinances and resolutions</strong><br><span class="meta">Municipal Code and adopted documents</span></span><span class="meta">Library</span></li>
+            <li><span><strong>Public and hearing notices</strong><br><span class="meta">Posted notices with dates and how to participate</span></span><span class="meta">Notices</span></li>
+            <li><span><strong>Water Quality Reports 2024 and 2025</strong><br><span class="meta">Annual reports linked from the Town homepage</span></span><span class="meta">Reports</span></li>
           </ul>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section id="notices" aria-labelledby="notices-h">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <h2 id="notices-h">Public notices and announcements</h2>
-          <p>One feed for public notices, hearing notices, employment, and urgent updates. Emergency banner at the top of every page when needed.</p>
-        </div>
-      </div>
-      <div class="sample-note"><strong>How staff use this:</strong> post a notice once, it appears here, on the homepage, and in search. No developer needed. Accessibility checklist built into the posting form (headings, alt text, plain-language summary).</div>
-    </div>
-  </section>
-
-  <section id="services" aria-labelledby="services-h">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <h2 id="services-h">Departments and services</h2>
-          <p>Every service named in the RFP gets a clear home with contact, hours, and next steps.</p>
-        </div>
-      </div>
-      <div class="grid services">
-        <article class="card"><h3>Town Council and staff</h3><p>Council information, staff directory, and contact paths for each department.</p><a class="cardlink" href="#government">Meet your Town government</a></article>
-        <article class="card"><h3>Permits and licensing</h3><p>Permit types, licensing information, required documents, and submission steps.</p><a class="cardlink" href="#forms">Start a permit</a></article>
-        <article class="card"><h3>Employment</h3><p>Current openings, job descriptions, and how to apply. Posted and removed by staff.</p><a class="cardlink" href="#forms">See openings</a></article>
-        <article class="card"><h3>Economic development</h3><p>Information for businesses considering Del Norte, with Town contacts and resources.</p><a class="cardlink" href="#contact">Talk to the Town</a></article>
-        <article class="card"><h3>Parks and recreation</h3><p>Parks information, facilities, and community programs with calendar links.</p><a class="cardlink" href="#calendar">Parks and events</a></article>
-        <article class="card"><h3>Frequently asked questions</h3><p>Plain-language answers to the questions Town Hall hears most, searchable on mobile.</p><a class="cardlink" href="#contact">Read FAQs</a></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="forms" aria-labelledby="forms-h">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <h2 id="forms-h">Forms, applications, and documents</h2>
-          <p>Download, print, or submit online where the Town allows. Each form states who receives it and what happens next.</p>
-        </div>
-      </div>
-      <table>
-        <thead><tr><th>Form or document (sample titles)</th><th>What it is for</th><th>Next step</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Permit application</strong></td><td>Building and related permits</td><td>Download or submit, then Town review</td></tr>
-          <tr><td><strong>Business licensing</strong></td><td>New and renewal licensing</td><td>Complete form, attach documents</td></tr>
-          <tr><td><strong>Utility service request</strong></td><td>Start, stop, or transfer service</td><td>Submit online or at Town Hall</td></tr>
-          <tr><td><strong>Public records request</strong></td><td>Request Town documents</td><td>Submit request, Town responds per policy</td></tr>
-          <tr><td><strong>Employment application</strong></td><td>Apply for Town openings</td><td>Apply by posted deadline</td></tr>
-        </tbody>
-      </table>
-      <p class="meta" style="margin-top:10px">Sample titles show structure only. Live forms, fees, and deadlines come from the Town at build time.</p>
     </div>
   </section>
 
@@ -254,64 +289,176 @@
     <div class="wrap">
       <div class="section-head">
         <div>
-          <h2 id="utilities-h">Utilities</h2>
-          <p>Utility information residents can act on without hunting: services, billing, outages, and who to call.</p>
+          <div class="kicker">Water and sewer</div>
+          <h2 id="utilities-h">Utilities: rates, watering days, and emergencies</h2>
+          <p>Rates from the Town of Del Norte Fee Schedule (2026 page). Confirm current rates with Town Hall, as the Board may revise fees.</p>
         </div>
       </div>
-      <div class="steps">
-        <div class="card"><div class="stepnum">1</div><h3>Find your service</h3><p>See which utility services the Town provides and what each covers.</p></div>
-        <div class="card"><div class="stepnum">2</div><h3>Pay or get help</h3><p>Payment options, billing questions, and assistance information in plain language.</p></div>
-        <div class="card"><div class="stepnum">3</div><h3>Report a problem</h3><p>Outage and urgent issue contacts, with after-hours instructions when the Town provides them.</p></div>
+      <div class="stats" style="margin-bottom:14px">
+        <div class="stat"><b>12 mi</b><span>Water lines maintained</span></div>
+        <div class="stat"><b>12 mi</b><span>Sewer lines maintained</span></div>
+        <div class="stat"><b>$38.74</b><span>Residential water base rate</span></div>
+        <div class="stat"><b>$67.85</b><span>Residential sewer flat rate</span></div>
+      </div>
+      <div class="grid two">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Utility charge</th><th>Amount</th></tr></thead>
+            <tbody>
+              <tr><td>Residential water base rate</td><td>$38.74</td></tr>
+              <tr><td>Water usage, per 1,000 gallons (residential)</td><td>$2.14</td></tr>
+              <tr><td>Commercial water base rate</td><td>$41.22</td></tr>
+              <tr><td>Water usage, per 1,000 gallons (commercial)</td><td>$2.76</td></tr>
+              <tr><td>Monthly Water Improvement Fee</td><td>$11.00</td></tr>
+              <tr><td>Residential sewer, monthly flat rate</td><td>$67.85</td></tr>
+              <tr><td>Commercial sewer, monthly flat rate</td><td>$67.85</td></tr>
+              <tr><td>Water tap, 3/4 inch</td><td>$3,000 plus extension costs</td></tr>
+              <tr><td>Sewer tap, 4 inch</td><td>$3,000</td></tr>
+              <tr><td>Water meter</td><td>$1,500 plus added costs for large meters</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:14px">
+            <h3>Watering days</h3>
+            <p><strong>North of Highway 160:</strong> Monday, Wednesday, and Saturday.<br><strong>South of Highway 160:</strong> Tuesday, Thursday, and Sunday.<br><strong>Watering times:</strong> 6 to 10 a.m. and 6 to 10 p.m.<br><strong>Friday:</strong> Town parks.</p>
+          </div>
+          <div class="card">
+            <h3>Seasonal Town notices</h3>
+            <p><strong>Mosquito control:</strong> Public Works sprays about June 1 through the end of August, every Tuesday and Thursday evening, weather permitting. Close windows and keep children inside during spraying.<br><strong>Weed control:</strong> Residents keep weeds in check in yards, alleys, and right-of-ways.<br><strong>Emergency:</strong> Water and sewer after hours, 719-850-9911.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="calendar" aria-labelledby="calendar-h">
+  <section id="public-works" aria-labelledby="pw-h">
     <div class="wrap">
       <div class="section-head">
         <div>
-          <h2 id="calendar-h">Town calendar and events</h2>
-          <p>Meetings, hearings, Town events, and community dates in one calendar staff can update in minutes.</p>
+          <div class="kicker">Streets, water, sewer, snow</div>
+          <h2 id="pw-h">Public Works</h2>
+          <p>150 Oak Street, Del Norte, CO. Hours listed on the Town site: Monday to Thursday, 7 a.m. to 5 p.m. Town Shop: 719-850-1968. Town Hall: 719-657-2708. After-hours emergency: 719-850-9911.</p>
         </div>
+        <a class="btn dark" href="#contact">Report a problem</a>
       </div>
-      <div class="card">
-        <ul class="list">
-          <li><span><strong>Town events</strong><br><span class="meta">Community events with location and details</span></span><span class="meta">Calendar</span></li>
-          <li><span><strong>Meeting schedule</strong><br><span class="meta">Regular meeting dates linked to agendas</span></span><span class="meta">Calendar</span></li>
-          <li><span><strong>Deadlines</strong><br><span class="meta">Filing, payment, and application deadlines</span></span><span class="meta">Calendar</span></li>
-        </ul>
+      <div class="grid three">
+        <article class="card photo"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&q=80&auto=format&fit=crop" alt="Green valley hills in morning light"><div class="pad"><h3>Water and sewer systems</h3><p>Safe drinking water, reliable sewer service, hydrant maintenance, meter reading, monthly state compliance sampling, tap installation, and emergency response day or night.</p></div></article>
+        <article class="card photo"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80&auto=format&fit=crop" alt="Snowy Colorado mountain peaks"><div class="pad"><h3>Streets, drainage, and snow</h3><p>Town streets, drainage and storm sewer, snow and ice plowing on major and residential streets, and utility system upgrades.</p></div></article>
+        <article class="card photo"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&q=80&auto=format&fit=crop" alt="Mountain lake and valley landscape"><div class="pad"><h3>Cemetery and community services</h3><p>The Town cares for the Del Norte Cemetery. For burial information, call Town Hall. A minimum of three days is required for burials.</p></div></article>
       </div>
     </div>
   </section>
 
-  <section id="government" aria-labelledby="government-h">
+  <section id="permits" aria-labelledby="permits-h">
     <div class="wrap">
       <div class="section-head">
         <div>
-          <h2 id="government-h">Government and transparency</h2>
-          <p>Council, ordinances, resolutions, budgets and documents where the Town publishes them, plus how decisions get made.</p>
+          <div class="kicker">Build, license, apply</div>
+          <h2 id="permits-h">Permits, licensing, and fees</h2>
+          <p>All building permits require a Site Zoning Verification application through Town Hall before a building permit is issued. Permits are issued by the Rio Grande County Building Department, Randy Kern, 719-657-9472.</p>
         </div>
       </div>
-      <div class="grid services">
-        <article class="card"><h3>Town Council</h3><p>Council information, meeting schedule, agendas, minutes, and public comment guidance.</p></article>
-        <article class="card"><h3>Ordinances and resolutions</h3><p>Adopted ordinances and resolutions in a searchable document library.</p></article>
-        <article class="card"><h3>Staff directory</h3><p>Departments, staff contacts, and Town Hall hours. Updated by staff as roles change.</p></article>
+      <div class="grid two">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Fee Schedule item (2026)</th><th>Cost</th></tr></thead>
+            <tbody>
+              <tr><td>Business License</td><td>$50.00</td></tr>
+              <tr><td>Re-zoning</td><td>$200.00 plus possible engineering and attorney costs</td></tr>
+              <tr><td>Conditional Use Review and Permit</td><td>$200.00 plus costs</td></tr>
+              <tr><td>Land Variance and Appeal Form</td><td>$500.00</td></tr>
+              <tr><td>Storage container application, under 20 ft</td><td>$25.00</td></tr>
+              <tr><td>Storage container application, over 20 ft</td><td>$150.00, conditional use review</td></tr>
+              <tr><td>Occupation Tax</td><td>$250.00</td></tr>
+              <tr><td>Special Events Permit, liquor (nonprofits only)</td><td>$25.00 per day</td></tr>
+              <tr><td>Del Norte storage rental, smaller unit (DN COOP)</td><td>$75.00 per month</td></tr>
+              <tr><td>Del Norte storage rental, larger unit</td><td>$150.00 per month</td></tr>
+            </tbody>
+          </table>
+          <p class="meta" style="margin-top:8px">Excerpt for layout. The live site links the full current Fee Schedule and notes that state fees also apply where listed.</p>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:14px">
+            <h3>Permit steps</h3>
+            <p><strong>1.</strong> Contact Town Hall at 719-657-2708 for Site Zoning Verification.<br><strong>2.</strong> Complete the verification application before any building permit.<br><strong>3.</strong> Building permits through Rio Grande County Building Department, Randy Kern, 719-657-9472.<br><strong>4.</strong> Liquor licensing follows the Colorado Liquor Code through the Colorado Liquor Enforcement Division, handled locally through the Town Clerk.</p>
+          </div>
+          <div class="notebox"><strong>Serve on a board:</strong> The Town accepts letters of interest for the Planning Commission (two-year term, qualified electors living in Town limits) and the Public Arts Commission (three-year term, open to San Luis Valley residents). Call Town Hall at 719-657-2708 for an application.</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section aria-labelledby="how-h">
+  <section id="government" aria-labelledby="gov-h">
     <div class="wrap">
       <div class="section-head">
         <div>
-          <h2 id="how-h">Built for Town staff to run</h2>
-          <p>WordPress with simple templates, training, backups, security updates, and support. The Town owns the domain, content, and data.</p>
+          <div class="kicker">Town Hall services</div>
+          <h2 id="gov-h">Government, records, and elections</h2>
+          <p>Real Town Hall functions from the Town Administration page, organized so residents reach the right office first try.</p>
         </div>
       </div>
-      <div class="steps">
-        <div class="card"><div class="stepnum">1</div><h3>Post in minutes</h3><p>Add pages, agendas, notices, events, photos, and documents with guided forms.</p></div>
-        <div class="card"><div class="stepnum">2</div><h3>Accessible by default</h3><p>WCAG 2.1 AA templates, keyboard access, contrast checks, and staff accessibility guidance.</p></div>
-        <div class="card"><div class="stepnum">3</div><h3>Supported for 3 years</h3><p>Hosting, SSL, backups, security monitoring, and help by phone and email during the term.</p></div>
+      <div class="grid three">
+        <article class="card"><h3>Town Administrator / Town Clerk</h3><p>Appointed by the Board of Trustees. Chief executive for Town operations, departments, and staff. Responds to public inquiries, coordinates information to citizens and media, oversees the annual proposed budget, and supervises department heads including Land Use and Public Works.</p></article>
+        <article class="card"><h3>Town Treasurer / Finance Director</h3><p>Appointed by the Board of Trustees. Accounts payable and receivable, payroll, general accounting, financial reporting, and production of the annual budget. Primary financial resource to the Board, staff, and public.</p></article>
+        <article class="card"><h3>Records, elections, and licensing</h3><p><strong>Records:</strong> The Town Clerk is records custodian. Request records at Town Hall during business hours.<br><strong>Elections:</strong> The Town Clerk is Election Official. Regular elections are the first Tuesday after the first Monday of even-numbered years.<br><strong>Liquor:</strong> Licensing under the Colorado Liquor Code.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="riverfront" aria-labelledby="river-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Community project</div>
+          <h2 id="river-h">Del Norte Riverfront and Riverwalk</h2>
+          <p>Featured projects from the Town homepage, given a proper home with updates staff can post.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=1400&q=80&auto=format&fit=crop" alt="Calm river and shoreline landscape">
+        <div class="pad">
+          <h3>Rio Grande riverfront near North Park</h3>
+          <p>The Del Norte Riverfront Project improves recreation opportunities and access, and the ecological condition of riparian areas for fish and wildlife habitat on the Rio Grande near North Park in Del Norte. The Riverwalk Project extends that access for residents and visitors.</p>
+          <p style="margin-top:10px">In the live site, this section carries project updates, meeting notices, maps, photos, and ways for residents to follow progress, all posted by Town staff without a developer.</p>
+          <p style="margin-top:14px"><a class="btn" href="#contact">Follow project updates</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Plain-language help</div>
+          <h2 id="faq-h">Frequently asked questions</h2>
+          <p>Answers use Town-published information only. Tap a question to open it.</p>
+        </div>
+      </div>
+      <details><summary>How do I pay my water bill online?</summary><p>Use the official portal at colorado.gov/payment/delnorte. Do not use DOXO.com. The Town is not affiliated with DOXO. You can also contact Town Hall at 719-657-2708 for help.</p></details>
+      <details><summary>When does the Town Board meet?</summary><p>Town Board meetings are on the second Wednesday of each month at 6 p.m. at Town Hall, 140 Spruce Street. The Town Clerk records minutes for every Town Board meeting. Special meetings are scheduled as needed.</p></details>
+      <details><summary>What are my watering days?</summary><p>North of Highway 160: Monday, Wednesday, and Saturday. South of Highway 160: Tuesday, Thursday, and Sunday. Watering times are 6 to 10 a.m. and 6 to 10 p.m. Friday is for Town parks.</p></details>
+      <details><summary>Who do I call for a water or sewer emergency after hours?</summary><p>Call 719-850-9911. During business hours, call Town Hall at 719-657-2708 or the Town Shop at 719-850-1968. Public Works is at 150 Oak Street.</p></details>
+      <details><summary>How do I get a building permit?</summary><p>Start with Town Hall. All permits require a Site Zoning Verification application before a building permit is issued. Building permits are issued by the Rio Grande County Building Department, Randy Kern, 719-657-9472.</p></details>
+      <details><summary>How do I request public records?</summary><p>The Town Clerk maintains all public records and responds to open records requests. Visit Town Hall at 140 Spruce Street during normal business hours to view or request copies.</p></details>
+      <details><summary>When are Town elections?</summary><p>Regular elections are held on the first Tuesday after the first Monday of even-numbered years. The Town Clerk is the Election Official.</p></details>
+    </div>
+  </section>
+
+  <section aria-labelledby="staff-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">For the selection committee</div>
+          <h2 id="staff-h">Built for Town staff to run for 3 years</h2>
+          <p>WordPress with simple templates, training, backups, security updates, and support. The Town owns delnortecolorado.com, the content, and the data.</p>
+        </div>
+      </div>
+      <div class="grid three">
+        <article class="card"><span class="pill">Post in minutes</span><h3>Agendas, notices, events</h3><p>Guided forms for agendas, minutes, public notices, calendar events, documents, and photos. No developer needed for routine posting.</p></article>
+        <article class="card"><span class="pill">Accessible by default</span><h3>Federal and Colorado ready</h3><p>WCAG 2.1 AA templates, keyboard access, contrast checks, accessible forms, and staff guidance for headings, alt text, and plain-language summaries.</p></article>
+        <article class="card"><span class="pill">Supported term</span><h3>Hosting, security, backups</h3><p>SSL, security monitoring, software updates, automated backups, role-based admin access, and phone and email support during the 3-year term.</p></article>
       </div>
     </div>
   </section>
@@ -321,37 +468,50 @@
       <div class="cta">
         <div>
           <h2 id="contact-h">Visit or contact Town Hall</h2>
-          <p>140 Spruce Street, Del Norte, CO 81132 &nbsp;|&nbsp; 719-657-2708<br>Directions, hours, and department contacts live here in the finished site.</p>
+          <p>140 Spruce Street, PO Box 249, Del Norte, CO 81132<br>Town Hall: 719-657-2708 &nbsp;|&nbsp; Town Shop: 719-850-1968 &nbsp;|&nbsp; After-hours water emergency: 719-850-9911</p>
         </div>
         <div>
           <a class="btn gold" href="tel:+17196572708">Call Town Hall</a>
-          <a class="btn ghost" href="#forms">Get a form</a>
+          <a class="btn ghost" href="#pay">Pay water bill</a>
         </div>
       </div>
     </div>
   </section>
 </main>
 
+<div class="sticky-call" aria-label="Quick call actions">
+  <a class="btn gold" href="tel:+17196572708">Call Town Hall</a>
+  <a class="btn" href="#pay">Pay Bill</a>
+</div>
+
 <footer class="site">
   <div class="wrap">
     <div class="footgrid">
       <div>
         <h3>Town of Del Norte, Colorado</h3>
-        <p style="margin:0;font-size:14px">140 Spruce Street<br>Del Norte, CO 81132<br>719-657-2708</p>
+        <p>140 Spruce Street, PO Box 249<br>Del Norte, CO 81132<br>719-657-2708</p>
       </div>
       <div>
-        <h3>Quick links</h3>
+        <h3>Residents</h3>
+        <ul>
+          <li><a href="#pay">Pay water bill</a></li>
+          <li><a href="#utilities">Rates and watering days</a></li>
+          <li><a href="#permits">Permits and fees</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Government</h3>
         <ul>
           <li><a href="#meetings">Agendas and minutes</a></li>
-          <li><a href="#notices">Public notices</a></li>
-          <li><a href="#forms">Forms and permits</a></li>
-          <li><a href="#utilities">Utilities</a></li>
-          <li><a href="#calendar">Calendar</a></li>
+          <li><a href="#government">Records and elections</a></li>
+          <li><a href="#public-works">Public Works</a></li>
+          <li><a href="#riverfront">Riverfront Project</a></li>
         </ul>
       </div>
       <div>
         <h3>About this mockup</h3>
-        <p style="margin:0;font-size:14px">Concept layout for proposal review. All Town facts shown come from the Town RFP. Sample listings are illustrative and will be replaced with Town content at build time.</p>
+        <p>Concept layout for proposal review. Town facts, rates, schedules, and contacts come from delnortecolorado.com and the Town RFP. Confirm current details with the Town before relying on them.</p>
       </div>
     </div>
     <div class="fine">
@@ -360,5 +520,27 @@
     </div>
   </div>
 </footer>
+<script>
+(function(){
+  var form=document.getElementById('site-search');
+  var input=document.getElementById('q');
+  var status=document.getElementById('search-status');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.service-card'));
+  function run(q){
+    q=(q||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var hay=(c.getAttribute('data-search')+' '+c.textContent).toLowerCase();
+      var ok=!q||hay.indexOf(q)>-1;
+      c.classList.toggle('hidden-card',!ok);
+      if(ok)shown++;
+    });
+    if(status){status.textContent=q?('Showing '+shown+' of '+cards.length+' services for "'+q+'".'):"";}
+    return shown;
+  }
+  if(form){form.addEventListener('submit',function(e){e.preventDefault();var n=run(input.value);var grid=document.getElementById('service-grid');if(grid){grid.scrollIntoView({behavior:'smooth',block:'start'});}if(n===1){var first=document.querySelector('.service-card:not(.hidden-card) a');if(first){first.focus({preventScroll:true});}}});}
+  if(input){input.addEventListener('input',function(){run(input.value);});}
+})();
+</script>
 </body>
 </html>
