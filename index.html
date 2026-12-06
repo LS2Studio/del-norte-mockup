@@ -36,6 +36,15 @@
   .iconrow a{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:14px 6px 12px;color:var(--pine);text-decoration:none;font-weight:800;font-size:13px;border-right:1px solid var(--line2)}
   .iconrow a:last-child{border-right:0}.iconrow img{width:44px;height:44px;object-fit:contain}
   .iconrow a:hover{background:var(--sand)}
+  .hero-full{position:relative;min-height:520px;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#102a3e}
+  .hero-full img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+  .hero-full .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,42,62,.18) 0%,rgba(16,42,62,.62) 72%,rgba(16,42,62,.88) 100%)}
+  .hero-full .inner{position:relative;z-index:2;width:100%;padding:34px 0 30px}
+  .hero-full .eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:12.5px;font-weight:800;color:#f2d98c}
+  .hero-full h2{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(38px,6.2vw,68px);line-height:.98;margin:8px 0 10px;max-width:12ch}
+  .hero-full p{max-width:58ch;font-size:17px;color:#eef4f8;margin:0 0 16px}
+  .hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+  .seal-svg{width:74px;height:74px;flex:0 0 auto}
   .hero{padding:22px 0 6px}
   .hero-grid{display:grid;grid-template-columns:1.55fr .95fr;gap:20px}
   @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
@@ -123,7 +132,7 @@
       <span><a href="#contact">Contact</a> &nbsp; <a href="#faq">FAQs</a> &nbsp; <a href="#about-mockup">About this mockup</a></span>
     </div>
     <div class="mast-main">
-      <div class="seal" aria-hidden="true">DN</div>
+      <svg class="seal-svg" viewBox="0 0 100 100" role="img" aria-label="Town of Del Norte seal concept: San Juan Mountains over the Rio Grande, established 1872"><circle cx="50" cy="50" r="48" fill="#17384d"/><circle cx="50" cy="50" r="44" fill="#f4efe4"/><circle cx="68" cy="30" r="9" fill="#e8c85a"/><path d="M14 58 L34 30 L44 44 L56 26 L72 46 L80 38 L88 58 Z" fill="#20506e"/><path d="M34 30 L40 38 L34 42 L29 36 Z M56 26 L62 34 L56 39 L51 32 Z" fill="#fff"/><path d="M14 62 C28 56 36 68 50 62 C64 56 72 68 88 62 L88 72 C72 78 64 66 50 72 C36 78 28 66 14 72 Z" fill="#1b7f8e"/><text x="50" y="84" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" font-weight="700" fill="#17384d">EST. 1872</text><text x="50" y="18" text-anchor="middle" font-family="Georgia,serif" font-size="8.5" font-weight="700" letter-spacing="1.5" fill="#17384d">DEL NORTE</text></svg>
       <div>
         <h1>Town of Del Norte, Colorado</h1>
         <p>Pay a water bill, read an agenda, check watering days, pull a permit, or find Town Hall. Rebuilt around the tasks residents do most, in the Town own words and records.</p>
@@ -135,7 +144,7 @@
 
 <nav class="main" aria-label="Main">
   <div class="wrap">
-    <a href="#pay">Pay Water Bill</a><a href="#meetings">Meetings</a><a href="#utilities">Utilities</a><a href="#permits">Permits and Fees</a><a href="#public-works">Public Works</a><a href="#government">Government</a><a href="#jobs">Jobs</a><a href="#report">Report a Problem</a><a href="#portal">My Del Norte</a><a href="#webapp">Web App</a><a href="#contact">Contact</a>
+    <a href="#government">Government</a><a href="#public-works">Departments</a><a href="#towntalk">Community</a><a href="#development">Businesses</a><a href="#howdoi">How Do I?</a><a href="#meetings">Meetings</a><a href="#report">Report</a><a href="#portal">My Del Norte</a><a href="#pay" style="background:var(--gold);border-radius:6px">Pay Bill</a>
   </div>
 </nav>
 
@@ -148,6 +157,17 @@
     <a href="#calendar"><img src="https://www.delnortecolorado.com/wp-content/uploads/2020/03/Icon-Calendar.png" alt="">Calendar</a>
     <a href="#code"><img src="https://www.delnortecolorado.com/wp-content/uploads/2022/01/code-icon-PNG.png" alt="">Municipal Code</a>
     <a href="#towntalk"><img src="https://www.delnortecolorado.com/wp-content/uploads/2026/03/TownTalkIcon3.png" alt="">Town Talk</a>
+  </div>
+</div>
+
+<div class="hero-full">
+  <img class="bg" src="https://www.delnortecolorado.com/wp-content/uploads/2020/05/IMG_2606-1000.jpg" alt="Rio Grande Riverwalk at Town Park in Del Norte">
+  <div class="shade"></div>
+  <div class="wrap inner">
+    <div class="eyebrow">The Town of</div>
+    <h2>Del Norte, Colorado</h2>
+    <p>On the Rio Grande, in the San Luis Valley. Pay a bill, read an agenda, report a problem, or find Town Hall, all in one place.</p>
+    <div class="hero-actions"><a class="btn gold" href="#pay">Pay Water Bill</a><a class="btn plain" href="#howdoi">Explore Town Services</a><a class="btn dark" href="#report">Report a Problem</a></div>
   </div>
 </div>
 
