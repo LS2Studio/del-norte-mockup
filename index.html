@@ -117,6 +117,20 @@
   .fine{border-top:1px solid rgba(255,255,255,.18);margin-top:16px;padding-top:12px;font-size:12.5px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
   .hidden-card{display:none !important}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.v6-top{max-width:1120px;margin:0 auto;padding:0 20px}
+.alert{background:#c2410c;color:#fff;font-weight:800;padding:10px 20px;text-align:center}
+.searchbar{display:flex;gap:10px;max-width:620px;margin:14px auto 0}
+.searchbar input{flex:1;padding:12px;border-radius:999px;border:0;font-size:15px}
+.searchbar button{border-radius:999px;border:0;background:#facc15;font-weight:900;padding:12px 20px}
+.quickrow{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:14px auto 0;max-width:1120px;padding:0 20px}
+.quickrow a{background:#fff;border:1px solid #dbe4ef;border-radius:12px;padding:14px;text-align:center;font-weight:800;color:#173a5e;text-decoration:none}
+.newsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.newscard{background:#fff;border:1px solid #dbe4ef;border-radius:14px;padding:16px}
+.newscard .d{color:#b45309;font-weight:900;font-size:12px;letter-spacing:.1em}
+.meetrow{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid #e5ecf4}
+.meetrow b{background:#173a5e;color:#fff;border-radius:10px;padding:8px 10px;white-space:nowrap}
+@media(max-width:760px){.quickrow{grid-template-columns:repeat(2,1fr)}.newsgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
