@@ -17,9 +17,9 @@
 <header class="mast">
   <div class="wrap">
     <div class="mast-top">
-      <span>140 Spruce Street, PO Box 249, Del Norte, CO 81132</span>
+      <span><strong>Official Town Website</strong> &nbsp; 140 Spruce Street, PO Box 249, Del Norte, CO 81132</span>
       <span>Rio Grande County | San Luis Valley | Incorporated 1872</span>
-      <span><a href="government.html">Contact Town Hall</a> &nbsp; <a href="proposal.html">About this demonstration</a></span>
+      <span><a href="government.html#contact">Contact</a> &nbsp; <a href="espanol.html">Espa&ntilde;ol</a> &nbsp; <a href="proposal.html">About this demonstration</a></span>
     </div>
     <div class="mast-main">
       <div class="wordmark">
@@ -48,6 +48,27 @@
     <div class="feat"><h3>Sign up for notifications</h3><p>Text <strong>DELNORTE</strong> to the Town short code (assigned at build) for street closures, water line breaks, watering changes, mosquito spraying, meeting notices, and emergency alerts. Reply STOP to end. One-way alerts only.</p><p class="caption">Demonstration only. No signup runs here.</p></div>
     <div class="feat"><h3>Ask or report by text</h3><p>Text <strong>Hi</strong> to the Town two-way number (assigned at build), then a keyword: <strong>Permits</strong>, <strong>Bill Pay</strong>, <strong>Watering</strong>, <strong>Meetings</strong>, <strong>Contact</strong>. Text <strong>REPORT</strong> to start a service request. Same requests as the web form, tracked to Town Hall and Public Works.</p></div>
   </div>
+  <form id="alertForm" aria-label="Text alert signup demonstration" novalidate>
+    <fieldset>
+      <legend>Sign up for text alerts (demonstration)</legend>
+      <label for="phone">Mobile number</label>
+      <input type="text" id="phone" name="phone" placeholder="(719) 555-0100" inputmode="tel" autocomplete="tel">
+      <p style="font-weight:700;margin-bottom:6px">Alert types</p>
+      <label style="font-weight:400"><input type="checkbox" name="atype" value="Street closures" checked style="width:auto;margin-right:8px"> Street closures</label>
+      <label style="font-weight:400"><input type="checkbox" name="atype" value="Water line breaks" checked style="width:auto;margin-right:8px"> Water line breaks</label>
+      <label style="font-weight:400"><input type="checkbox" name="atype" value="Meeting notices" checked style="width:auto;margin-right:8px"> Meeting notices</label>
+      <label style="font-weight:400"><input type="checkbox" name="atype" value="Emergency alerts" checked style="width:auto;margin-right:8px"> Emergency alerts</label>
+      <button class="btn" type="submit" style="margin-top:16px">Sign up (demonstration)</button>
+      <p id="alertError" class="hidden" style="color:#8A4527;font-weight:700;margin-top:10px">Add a 10-digit mobile number to sign up.</p>
+      <p class="caption">Demonstration only. No texts are sent from this page. Reply STOP to end in the finished build.</p>
+    </fieldset>
+  </form>
+  <div id="alertDone" class="success hidden" tabindex="-1">
+    <h3>Signed up (demonstration)</h3>
+    <p id="alertSummary"></p>
+    <p>In the finished build, a confirmation text arrives right away. This demonstration sends nothing.</p>
+    <p><a class="btn plain" href="alerts.html">Change signup</a></p>
+  </div>
   <div class="callout green"><p><strong>Emergency alerts today:</strong> boil water, disaster declarations, evacuations, and road closures post on the Town homepage and in Town Talk News. The finished site links County alerts with Town alerts in one feed. See the <a href="government.html#emergency">emergency hub</a>.</p></div>
 </section>
 </div></main>
@@ -58,10 +79,26 @@
       <div><h3>Town of Del Norte, Colorado</h3><p>140 Spruce Street, PO Box 249<br>Del Norte, CO 81132<br>Town Hall: 719-657-2708<br>Town Shop: 719-850-1968<br>After-hours water emergency: 719-850-9911</p></div>
       <div><h3>Residents</h3><ul><li><a href="utilities.html#pay">Pay water bill</a></li><li><a href="utilities.html">Rates and watering days</a></li><li><a href="permits.html">Permits and fees</a></li><li><a href="report.html">Report a problem</a></li><li><a href="alerts.html">Text alerts</a></li></ul></div>
       <div><h3>Government</h3><ul><li><a href="meetings.html">Agendas, minutes, video</a></li><li><a href="government.html">Staff directory</a></li><li><a href="government.html#code">Municipal Code</a></li><li><a href="government.html#jobs">Jobs and boards</a></li></ul></div>
-      <div><h3>Demonstration notice</h3><p>Proposal demonstration. Not the Town website. No payments, forms, or logins operate here. The official site today is delnortecolorado.com. Town photographs from the Town website. <a href="proposal.html">Read the proposal information page</a>.</p></div>
+      <div><h3>Demonstration notice</h3><p>Proposal demonstration. Not the Town website. Search and forms work here as demonstrations only. Nothing is sent to the Town, and no payments or logins operate here. The official site today is delnortecolorado.com. Town photographs from the Town website. <a href="proposal.html">Read the proposal information page</a>.</p></div>
     </div>
     <div class="fine"><span>Demonstration prepared by Lexis Sapphire Studio for proposal review.</span><span>Built by <a href="https://lexissapphirestudio.com/">Lexis Sapphire Studio</a></span></div>
   </div>
 </footer>
+<script>
+document.getElementById('alertForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var phone = document.getElementById('phone').value.replace(/\D/g, '');
+  var err = document.getElementById('alertError');
+  if (phone.length !== 10) { err.classList.remove('hidden'); document.getElementById('phone').focus(); return; }
+  err.classList.add('hidden');
+  var types = Array.from(document.querySelectorAll('input[name="atype"]:checked')).map(function (c) { return c.value; });
+  document.getElementById('alertSummary').textContent =
+    'Alerts for (' + phone.slice(0, 3) + ') ' + phone.slice(3, 6) + '-' + phone.slice(6) + ': ' + (types.join(', ') || 'all alert types') + '.';
+  document.getElementById('alertForm').classList.add('hidden');
+  var done = document.getElementById('alertDone');
+  done.classList.remove('hidden');
+  done.focus();
+});
+</script>
 </body>
 </html>
